@@ -59,7 +59,7 @@ talkbank-parser = { git = "https://github.com/TalkBank/chatter", tag = "v0.34.3"
 # WASM (Pyodide/emscripten) uses the pure-Rust re2c parser to avoid compiling
 # tree-sitter's C runtime under emscripten.
 [target.'cfg(target_family = "wasm")'.dependencies]
-talkbank-parser-re2c = { git = "https://github.com/TalkBank/chatter", tag = "v0.34.3" }
+talkbank-parser-re2c = { git = "https://github.com/TalkBank/chatter", tag = "v0.38.0" }
 
 [dev-dependencies]
 tempfile = "3"
