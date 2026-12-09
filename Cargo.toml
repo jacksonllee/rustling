@@ -50,7 +50,7 @@ zstd = "0.14"
 # published to crates.io (planned for its 1.0 release). talkbank-model is the
 # typed CHAT AST + validation (pure Rust, wasm-clean); the parser backend is
 # target-gated below (tree-sitter natively, pure-Rust re2c on wasm).
-talkbank-model = { git = "https://github.com/TalkBank/chatter", tag = "v0.34.3" }
+talkbank-model = { git = "https://github.com/TalkBank/chatter", tag = "v0.38.0" }
 
 # Native targets use the official tree-sitter-backed parser (compiles C via cc).
 [target.'cfg(not(target_family = "wasm"))'.dependencies]
