@@ -54,7 +54,7 @@ talkbank-model = { git = "https://github.com/TalkBank/chatter", tag = "v0.34.3" 
 
 # Native targets use the official tree-sitter-backed parser (compiles C via cc).
 [target.'cfg(not(target_family = "wasm"))'.dependencies]
-talkbank-parser = { git = "https://github.com/TalkBank/chatter", tag = "v0.34.3" }
+talkbank-parser = { git = "https://github.com/TalkBank/chatter", tag = "v0.38.0" }
 
 # WASM (Pyodide/emscripten) uses the pure-Rust re2c parser to avoid compiling
 # tree-sitter's C runtime under emscripten.
